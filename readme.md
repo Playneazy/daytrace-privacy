@@ -58,6 +58,6 @@
 
   <h2>9. Contact</h2>
   <p>If you have any questions about this Privacy Policy, you can contact us at:</p>
-  <p>your@email.com</p>
+  <p>shopworks.software@gmail.com</p>
 </body>
 </html>
